@@ -1,0 +1,32 @@
+[
+    {
+        "test_case": "TC1",
+        "uname":"preeti@abc.com",
+        "Password":"Abcd@123",
+        "Exp_Result":"log out"
+    },
+    {
+        "test_case": "TC2",
+        "uname":"Admin11",
+        "Password":"",
+        "Exp_Result":"The credentials provided are incorrect"
+    },
+    {
+        "test_case": "TC3",
+        "uname":"Admin1@abc.com",
+        "Password":"@#$%^&*",
+        "Exp_Result":"The credentials provided are incorrect"
+    },
+    {
+        "test_case": "TC4",
+        "uname":"",
+        "Password":"",
+        "Exp_Result":"The credentials provided are incorrect"
+    },
+    {
+        "test_case": "TC5",
+        "uname":"preeti@abc.com",
+        "Password":"",
+        "Exp_Result":"The credentials provided are incorrect"
+    }
+]

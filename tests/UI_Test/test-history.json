@@ -1,0 +1,71 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775718314621",
+      "timestamp": "2026-04-09T07:05:14.621Z"
+    },
+    {
+      "runId": "run-1775718441508",
+      "timestamp": "2026-04-09T07:07:21.508Z"
+    },
+    {
+      "runId": "run-1775722291287",
+      "timestamp": "2026-04-09T08:11:31.287Z"
+    }
+  ],
+  "tests": {
+    "[chrome] OrangeHRM_Login.spec.js::test @smoke": [
+      {
+        "passed": false,
+        "duration": 116028,
+        "timestamp": "2026-04-09T08:13:31.018Z",
+        "runId": "run-1775722291287",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775718314621",
+      "timestamp": "2026-04-09T07:05:14.621Z",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 123,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1775718441508",
+      "timestamp": "2026-04-09T07:07:21.508Z",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 43,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1775722291287",
+      "timestamp": "2026-04-09T08:11:31.287Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 119730,
+      "passRate": 0
+    }
+  ],
+  "runFiles": {
+    "run-1775718314621": "./history-runs/run-1775718314621.json",
+    "run-1775718441508": "./history-runs/run-1775718441508.json",
+    "run-1775722291287": "./history-runs/run-1775722291287.json"
+  }
+}

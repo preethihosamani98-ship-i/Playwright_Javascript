@@ -1,0 +1,88 @@
+{
+  "runId": "run-1775722291287",
+  "timestamp": "2026-04-09T08:11:31.287Z",
+  "tests": {
+    "[chrome] OrangeHRM_Login.spec.js::test @smoke": {
+      "testId": "[chrome] OrangeHRM_Login.spec.js::test @smoke",
+      "title": "test @smoke",
+      "file": "OrangeHRM_Login.spec.js",
+      "status": "failed",
+      "duration": 116028,
+      "retry": 0,
+      "error": "Error: locator.click: Target page, context or browser has been closed\nCall log:\n  - waiting for getByRole('listitem').filter({ hasText: 'blvGGZ bPfUBc' }).locator('i')\n\n    at C:\\Playwright_JS_Javascript\\tests\\UI_Test\\OrangeHRM_Login.spec.js:12:86",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 537,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 39,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 313,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 2809,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Username' })",
+          "duration": 426,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 23,
+          "category": "pw:api"
+        },
+        {
+          "title": "Pause",
+          "duration": 49307,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Password' })",
+          "duration": 1463,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 1086,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 1021,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('listitem').filter({ hasText: 'blvGGZ bPfUBc' }).locator('i')",
+          "duration": 49829,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Close context",
+          "duration": 5865,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Javascript\\test-results\\OrangeHRM_Login-test-smoke-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] OrangeHRM_Login.spec.js____test @smoke-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}
